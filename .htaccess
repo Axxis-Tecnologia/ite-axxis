@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^$ dist/index.html [L]
+RewriteCond %{DOCUMENT_ROOT}/dist/$1 -f [OR]
+RewriteCond %{DOCUMENT_ROOT}/dist/$1 -d
+RewriteRule ^(?!dist(?:/|$))(.+)$ dist/$1 [L]
