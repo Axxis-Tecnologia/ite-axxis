@@ -1,17 +1,13 @@
-const form=document.querySelector('#lead-form');
-form?.addEventListener('submit',event=>{
-  event.preventDefault();
-  if(!form.checkValidity()){
-    form.reportValidity();
-    return;
-  }
-  const data=new FormData(form);
-  const message=[
-    'Olá, vim pelo novo site da Axxis e gostaria de uma demonstração do VarejOnline.',
-    '',
-    'Nome: '+String(data.get('nome')).trim(),
-    'E-mail: '+String(data.get('email')).trim(),
-    'WhatsApp: '+String(data.get('whatsapp')).trim()
-  ].join('\n');
-  window.open('https://wa.me/5551996558394?text='+encodeURIComponent(message),'_blank','noopener');
-});
+const rotina = document.getElementById('rotina');
+const contato = document.getElementById('iniciar-conversa');
+function prepararConversa() {
+  const exemplo = rotina.selectedOptions[0].textContent.trim();
+  contato.dataset.assunto = rotina.value;
+  const mensagem = 'Olá! Vim pelo site da Axxis e gostaria de agendar uma demonstração. Quero ver como ' + exemplo + '.';
+  contato.href = 'https://wa.me/5551996558394?text=' + encodeURIComponent(mensagem);
+}
+if (rotina && contato) {
+  rotina.addEventListener('change', prepararConversa);
+  window.addEventListener('pageshow', prepararConversa);
+  prepararConversa();
+}

@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23075f59'/%3E%3Cpath d='M16 46 30 16h8l12 30h-9l-2-6H27l-3 6h-8Zm14-14h7l-3-9-4 9Z' fill='%23c8f135'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="../mobile-first.css"></head>
+<link rel="stylesheet" href="../mobile-first.css"><script src="/contato-axxis.js" defer></script></head>
 <body>
   <header>
     <div class="wrap nav">
@@ -37,7 +37,7 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <div class="trust-pill"><span></span> Canal homologado TOTVS · Atendimento em todo o Brasil</div>
-          <h1>Mais controle para sua loja. <em>Mais clareza para crescer.</em></h1>
+          <h1>O que você quer ver <em>na demonstração?</em></h1>
           <p class="lead">PDV, estoque, compras, financeiro, fiscal, clientes e gestão de redes em uma única solução — com implantação conduzida por quem conhece a rotina do varejo.</p>
           <div class="hero-actions">
             <a class="btn" href="#diagnostico">Quero uma demonstração <span>→</span></a>
@@ -47,15 +47,20 @@
         </div>
         <aside class="lead-card" id="diagnostico">
           <span class="form-kicker">DIAGNÓSTICO GRATUITO</span>
-          <h2>Vamos entender sua operação?</h2>
-          <p>Deixe seus contatos e fale com um especialista da Axxis.</p>
-          <form id="lead-form">
-            <label>Seu nome<input name="nome" autocomplete="name" required minlength="2" maxlength="80" placeholder="Como podemos te chamar?"></label>
-            <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="voce@empresa.com.br"></label>
-            <label>WhatsApp<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 ()+.-]{10,20}" maxlength="20" placeholder="(51) 99655-8394"></label>
-            <button class="btn form-btn" type="submit">Falar com especialista <span>→</span></button>
-            <small>Ao enviar, você será direcionado ao WhatsApp da Axxis.</small>
-          </form>
+          <h2>Escolha uma rotina da loja</h2>
+          <p>Vamos usar esse exemplo para preparar sua demonstração com a Axxis.</p>
+          <label for="rotina">Quero ver como
+            <select id="rotina" style="font-size:16px">
+              <option value="pdv">vender e fechar o caixa</option>
+              <option value="grade">repor por tamanho e cor</option>
+              <option value="financeiro">conferir vendas no cartão</option>
+              <option value="rede">comparar o estoque das lojas</option>
+              <option value="migracao">trocar de sistema</option>
+            </select>
+          </label>
+          <a id="iniciar-conversa" class="btn form-btn" data-assunto="pdv" href="https://wa.me/5551996558394?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20de%20ERP%20e%20PDV%20com%20a%20Axxis." target="_blank" rel="noopener">Abrir WhatsApp <span aria-hidden="true">→</span></a>
+          <small style="font-size:13px;color:#38504c">Envie a mensagem no WhatsApp para combinar o horário com a equipe.</small>
+          <small style="font-size:13px;color:#38504c">Prefere e-mail? <a style="color:#006454;text-decoration:underline" href="mailto:bruno@axxistecnologia.com.br?subject=Demonstra%C3%A7%C3%A3o%20Axxis">Escreva para a Axxis</a></small>
         </aside>
       </div>
     </section>
@@ -111,7 +116,7 @@
 
     <section class="results" id="resultados">
       <div class="wrap">
-        <div class="section-head"><div><span class="eyebrow">RESULTADOS QUE GERAM CONFIANÇA</span><h2>Marcas que evoluíram sua operação.</h2></div><p>Experiências reais de redes que buscaram mais velocidade, integração e visão do negócio.</p></div>
+        <div class="section-head"><div><span class="eyebrow">CASES PUBLICADOS PELO VAREJONLINE</span><h2>Marcas que evoluíram sua operação.</h2></div><p>Experiências reais de redes que buscaram mais velocidade, integração e visão do negócio.</p></div>
         <div class="case-grid">
           <article><span>MODA</span><h3>GUESS Brasil</h3><p>Mais agilidade nas lojas, estoque centralizado e atendimento orientado pelo histórico do cliente.</p><b>Dados conectados para vender melhor</b></article>
           <article><span>BELEZA</span><h3>L’Occitane au Brésil</h3><p>PDV implantado em 192 lojas, apoiando a operação omnichannel e os períodos de alto movimento.</p><b>Escala com experiência de compra</b></article>
@@ -145,6 +150,6 @@
     <div class="wrap footer-grid"><div class="footer-brand"><img src="../logo-axxis.webp" alt="Axxis Tecnologia" width="600" height="494" decoding="async"><img src="../selo-totvs.png" alt="Canal Homologado TOTVS" width="128" height="57" decoding="async"></div><p>Tecnologia, implantação e gestão para um varejo mais conectado.</p><div><a href="tel:+5551996558394">(51) 99655-8394</a><a href="mailto:bruno@axxistecnologia.com.br">bruno@axxistecnologia.com.br</a><span>Atendimento em todo o Brasil</span></div></div>
   </footer>
   <a class="whatsapp" href="https://wa.me/5551996558394?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Axxis." target="_blank" rel="noopener" aria-label="Falar com a Axxis pelo WhatsApp">WhatsApp</a>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261229" defer></script>
 </body>
 </html>
